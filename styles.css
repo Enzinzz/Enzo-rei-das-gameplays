@@ -1,0 +1,108 @@
+body {
+    color: rgb(221, 255, 30);
+    background: black;
+    margin: 0px;
+    font-family: "Viga", sans-serif;
+    margin-bottom: 100px;
+}
+
+header {
+    border-bottom: solid 2px rgb(221, 255, 30);
+    padding: 20px;
+    font-size: 32px;
+    color: rgb(221, 255, 30);
+    text-align: center; 
+}
+
+section {
+	background: rgb(197, 34, 34);
+	padding-bottom: 80px;
+	padding-top: 80px;
+}
+
+.chamada-texto {
+    margin-right: 5%;
+}
+
+h1 {
+  font-size: 40px;
+}
+
+p {
+  font-size: 20px;
+}
+
+.categoria-videos {
+  display: flex;
+  overflow-x: auto;
+  gap: 10px;
+}
+
+.thumb {
+    width: 300px;
+    height: auto;
+    border-radius: 8px
+}
+
+section {
+  padding-left: 20px;
+  padding-right: 20px;
+}
+
+section {
+  background: rgb(197, 34, 34);
+  padding-bottom: 80px;
+  padding-top: 80px;
+  display: flex;
+  justify-content: center;
+}
+
+section {
+  padding-left: 20px;
+  padding-right: 20px;
+}
+
+.chamada {
+  background: rgb(0, 0, 0);
+  padding-bottom: 80px;
+  padding-top: 80px;
+  display: flex;
+  justify-content: center;
+}
+
+.categoria {
+  padding-left: 20px;
+  padding-right: 20px;
+  margin-top: 50px;
+}
+
+
+.categoria-videos img {
+    opacity: 0.5;
+    height: 200px;
+}
+
+.categoria-videos img:hover {
+    opacity: 1.0;
+    border: 1px solid rgb(221, 255, 30);
+}
+
+.categoria h2 {
+    color: rgb(221, 255, 30)
+}
+
+.conteudo-principal {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.video-principal {
+  margin-top: 30px;
+  padding: 20px;
+  background-color: #1a1a1a;
+  border-radius: 12px;
+  box-shadow: 0 0 25px rgba(255, 255, 255, 0.2);
+}
+
